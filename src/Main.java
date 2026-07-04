@@ -1,10 +1,42 @@
 import Pilha.Pilha;
 import fila.Fila;
+import lista.Lista;
 
 public class Main {
     public static void main(String[] args) {
         //mostraPilha();
 
+        //mostrarFila();
+
+        //mostrarLista();
+    }
+
+    private static void mostrarLista(){
+        Lista lista = new Lista(5);
+
+        lista.listar("babaca", 0);
+        lista.listar(15, 1);
+        lista.listar("Henrique", 2);
+        lista.listar(17.8, 3);
+        lista.listar('a', 4);
+        lista.listar("Copa", 6);
+
+        lista.mostrarLista();
+
+        lista.remover("Henrique");
+
+        lista.mostrarLista();
+
+        lista.remover(17.8);
+
+        lista.mostrarLista();
+
+        lista.removerTodos();
+
+        lista.mostrarLista();
+    }
+
+    private static void mostrarFila() {
         Fila fila = new Fila(5);
 
         fila.enfileirar("Brasil");
